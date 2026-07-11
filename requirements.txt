@@ -1,0 +1,5 @@
+google-antigravity
+gspread
+google-auth
+python-dotenv
+pandas
